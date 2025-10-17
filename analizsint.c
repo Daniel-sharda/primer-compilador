@@ -13,6 +13,7 @@ void analsint() {
   while (preanalisis != FIN) {
     expr();
     parea(';');
+    emite(';', NINGUNO);
   }
 }
 
